@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#200406"/>
+      <stop offset="0.6" stop-color="#5f0718"/>
+      <stop offset="1" stop-color="#bf0d31"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fde7ec"/>
+      <stop offset="1" stop-color="#f8a0b1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#sky)"/>
+  <circle cx="290" cy="150" r="70" fill="url(#moon)" opacity="0.9"><animate attributeName="r" values="68;74;68" dur="4s" repeatCount="indefinite"/></circle>
+  <g fill="#fce8ea" opacity="0.7">
+    <circle cx="60" cy="60" r="1.5"/><circle cx="120" cy="110" r="1"/><circle cx="180" cy="50" r="1.5"/>
+    <circle cx="40" cy="180" r="1"/><circle cx="360" cy="40" r="1.2"/><circle cx="200" cy="140" r="1"/>
+  </g>
+  <g stroke="#f24064" stroke-width="3" opacity="0.5" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="-220 0;420 0" dur="1.6s" repeatCount="indefinite"/>
+    <line x1="20" y1="300" x2="140" y2="300"/><line x1="60" y1="320" x2="200" y2="320"/><line x1="10" y1="340" x2="110" y2="340"/>
+  </g>
+  <g fill="#210209">
+    <rect x="0" y="380" width="50" height="220"/><rect x="45" y="330" width="40" height="270"/>
+    <rect x="80" y="400" width="60" height="200"/><rect x="135" y="300" width="45" height="300"/>
+    <rect x="175" y="360" width="55" height="240"/><rect x="225" y="280" width="40" height="320"/>
+    <rect x="260" y="390" width="70" height="210"/><rect x="325" y="340" width="75" height="260"/>
+  </g>
+  <g fill="#f5708b" opacity="0.6"><animate attributeName="opacity" values="0.6;0.2;0.7;0.3;0.6" dur="3s" repeatCount="indefinite"/>
+    <rect x="145" y="320" width="6" height="8"/><rect x="160" y="340" width="6" height="8"/><rect x="235" y="300" width="6" height="8"/>
+    <rect x="245" y="330" width="6" height="8"/><rect x="340" y="360" width="6" height="8"/><rect x="360" y="380" width="6" height="8"/>
+    <rect x="55" y="350" width="6" height="8"/><rect x="190" y="380" width="6" height="8"/>
+  </g>
+  <rect x="0" y="470" width="400" height="130" fill="#200406" opacity="0.85"/>
+  <text x="200" y="525" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="900" fill="#fde7ec" letter-spacing="4">MIDNIGHT</text>
+  <text x="200" y="568" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#ee113d" letter-spacing="12">RUN</text>
+</svg>
